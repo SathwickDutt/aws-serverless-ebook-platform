@@ -2,6 +2,8 @@
 
 This repository contains the **eBook Landing** website. It’s a clean, modern landing page designed for promoting an eBook.  
 
+<img width="1902" height="978" alt="epic" src="https://github.com/user-attachments/assets/adf1d7b5-d33f-4713-8b7c-37553f69ce8f" />
+
 ---
 
 ## Features
